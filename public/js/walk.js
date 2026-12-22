@@ -698,7 +698,7 @@ async function start(useXR) {
   if (ac && ac.state === 'suspended') ac.resume();
   try {
     if (useXR) {
-      await goLandscape();
+      
       els.start.style.display = 'none';
       await startXR();
       return;
